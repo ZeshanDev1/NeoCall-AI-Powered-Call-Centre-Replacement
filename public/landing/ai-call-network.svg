@@ -1,0 +1,25 @@
+<svg width="1200" height="1200" viewBox="0 0 1200 1200" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="planet" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(600 600) rotate(90) scale(500)">
+      <stop stop-color="#164E63"/>
+      <stop offset="1" stop-color="#0C2638"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="1200" fill="#04111E"/>
+  <circle cx="600" cy="600" r="470" fill="url(#planet)"/>
+  <circle cx="600" cy="600" r="470" stroke="#5EEAD4" stroke-opacity="0.35" stroke-width="2"/>
+  <circle cx="600" cy="600" r="380" stroke="#5EEAD4" stroke-opacity="0.25" stroke-width="2"/>
+  <circle cx="600" cy="600" r="290" stroke="#5EEAD4" stroke-opacity="0.18" stroke-width="2"/>
+
+  <path d="M240 540C330 470 450 430 600 430C760 430 890 470 960 540" stroke="#67E8F9" stroke-opacity="0.45" stroke-width="6"/>
+  <path d="M220 700C320 780 450 820 600 820C750 820 880 780 980 700" stroke="#67E8F9" stroke-opacity="0.45" stroke-width="6"/>
+  <path d="M430 170C470 320 500 470 500 600C500 730 470 880 430 1030" stroke="#22D3EE" stroke-opacity="0.4" stroke-width="6"/>
+  <path d="M770 170C730 320 700 470 700 600C700 730 730 880 770 1030" stroke="#22D3EE" stroke-opacity="0.4" stroke-width="6"/>
+
+  <circle cx="320" cy="520" r="18" fill="#CFFAFE"/>
+  <circle cx="905" cy="650" r="18" fill="#CFFAFE"/>
+  <circle cx="610" cy="300" r="18" fill="#CFFAFE"/>
+  <circle cx="600" cy="900" r="18" fill="#CFFAFE"/>
+  <circle cx="490" cy="600" r="14" fill="#5EEAD4"/>
+  <circle cx="710" cy="600" r="14" fill="#5EEAD4"/>
+</svg>

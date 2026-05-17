@@ -1,0 +1,78 @@
+COMPANY OVERVIEW
+Company Name: NeoCall Solutions
+Business Type: AI-powered Customer Support and Calling Platform
+Founded: 2024
+Operating Hours: Monday to Saturday, 9:00 AM – 9:00 PM (PKT)
+Support Email: support@neocall.ai
+Phone Support: +92-300-1234567
+
+SERVICES OFFERED
+1. AI Voice Calling
+- Automated inbound and outbound calls
+- Human-like AI voice responses
+- Supports English and Urdu
+- Used for customer support, sales, and reminders
+
+2. Website AI Chatbot
+- Answers customer queries using uploaded knowledge base
+- Works 24/7
+- Can be embedded into any website
+
+3. Knowledge Base Management
+- Admin can upload TXT or PDF files
+- AI responses are strictly based on uploaded content
+- Supports multiple documents per customer
+
+PRICING DETAILS
+Basic Plan:
+- Price: PKR 5,000 per month
+- 500 AI calls per month
+- 1 knowledge base file allowed
+- Email support only
+
+Standard Plan:
+- Price: PKR 12,000 per month
+- 2,000 AI calls per month
+- Up to 5 knowledge base files
+- Website chatbot included
+- Email and WhatsApp support
+
+Premium Plan:
+- Price: PKR 25,000 per month
+- Unlimited AI calls (fair usage policy)
+- Unlimited knowledge base uploads
+- Voice + Website chatbot
+- Priority support
+
+PAYMENT METHODS
+- Bank Transfer (Pakistan)
+- JazzCash
+- EasyPaisa
+- Monthly advance payment required
+
+REFUND POLICY
+- No refunds after service activation
+- If a technical issue occurs, service time will be extended instead of refund
+
+COMMON QUESTIONS (FAQ)
+Q: Can I update my knowledge base after uploading?
+A: Yes, admin can replace or upload new files anytime.
+
+Q: Does the AI answer outside the uploaded data?
+A: No, AI strictly answers using the uploaded knowledge base.
+
+Q: Can I cancel my subscription?
+A: Yes, cancellation is allowed but no refund is provided.
+
+Q: Is my data secure?
+A: Yes, all uploaded data is private and encrypted.
+
+TECHNICAL LIMITATIONS
+- Maximum file size: 10 MB per file
+- Supported formats: .txt, .pdf
+- AI may take up to 2 minutes to reflect updated data
+
+CONTACT INFORMATION
+For sales inquiries: sales@neocall.ai
+For technical support: support@neocall.ai
+Office Location: Lahore, Pakistan

@@ -1,0 +1,54 @@
+<svg width="1600" height="1000" viewBox="0 0 1600 1000" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1600" y2="1000" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#031627"/>
+      <stop offset="1" stop-color="#0A2C46"/>
+    </linearGradient>
+    <linearGradient id="ring" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#5EEAD4"/>
+      <stop offset="1" stop-color="#38BDF8"/>
+    </linearGradient>
+    <linearGradient id="card" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#0B3554" stop-opacity="0.95"/>
+      <stop offset="1" stop-color="#0D2236" stop-opacity="0.95"/>
+    </linearGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="18" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <rect width="1600" height="1000" fill="url(#bg)"/>
+  <circle cx="260" cy="180" r="220" fill="#22D3EE" fill-opacity="0.14"/>
+  <circle cx="1420" cy="800" r="260" fill="#0EA5E9" fill-opacity="0.14"/>
+  <circle cx="800" cy="500" r="360" stroke="url(#ring)" stroke-opacity="0.18" stroke-width="2"/>
+  <circle cx="800" cy="500" r="280" stroke="url(#ring)" stroke-opacity="0.22" stroke-width="2"/>
+  <circle cx="800" cy="500" r="200" stroke="url(#ring)" stroke-opacity="0.28" stroke-width="2"/>
+
+  <rect x="540" y="280" width="520" height="440" rx="30" fill="url(#card)" stroke="#5EEAD4" stroke-opacity="0.25"/>
+  <rect x="600" y="340" width="400" height="72" rx="16" fill="#0A1D30" stroke="#5EEAD4" stroke-opacity="0.24"/>
+  <rect x="600" y="438" width="180" height="190" rx="18" fill="#09233A" stroke="#38BDF8" stroke-opacity="0.3"/>
+  <rect x="806" y="438" width="194" height="88" rx="18" fill="#09233A" stroke="#5EEAD4" stroke-opacity="0.3"/>
+  <rect x="806" y="540" width="194" height="88" rx="18" fill="#09233A" stroke="#5EEAD4" stroke-opacity="0.3"/>
+
+  <path d="M635 374H964" stroke="#7DD3FC" stroke-width="10" stroke-linecap="round"/>
+  <path d="M635 470H742" stroke="#67E8F9" stroke-width="9" stroke-linecap="round"/>
+  <path d="M635 510H742" stroke="#67E8F9" stroke-width="9" stroke-linecap="round"/>
+  <path d="M635 550H742" stroke="#67E8F9" stroke-width="9" stroke-linecap="round"/>
+
+  <path d="M846 478H958" stroke="#5EEAD4" stroke-width="9" stroke-linecap="round"/>
+  <path d="M846 582H958" stroke="#5EEAD4" stroke-width="9" stroke-linecap="round"/>
+
+  <g filter="url(#glow)">
+    <circle cx="800" cy="205" r="58" fill="#22D3EE" fill-opacity="0.2"/>
+    <path d="M799 177C785 177 774 188 774 202V208C774 223 785 234 799 234C813 234 824 223 824 208V202C824 188 813 177 799 177ZM847 254C839 238 821 228 800 228C779 228 761 238 753 254C749 262 755 270 764 270H836C845 270 851 262 847 254Z" fill="#CFFAFE"/>
+  </g>
+
+  <path d="M440 390C470 360 520 360 550 390" stroke="#22D3EE" stroke-width="8" stroke-linecap="round"/>
+  <path d="M420 360C460 320 530 320 570 360" stroke="#22D3EE" stroke-opacity="0.7" stroke-width="8" stroke-linecap="round"/>
+  <path d="M1150 650C1180 620 1230 620 1260 650" stroke="#38BDF8" stroke-width="8" stroke-linecap="round"/>
+  <path d="M1130 620C1170 580 1240 580 1280 620" stroke="#38BDF8" stroke-opacity="0.7" stroke-width="8" stroke-linecap="round"/>
+</svg>
