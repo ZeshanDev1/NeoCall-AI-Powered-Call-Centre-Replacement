@@ -12,6 +12,7 @@
   },
   "dependencies": {
     "@aws-sdk/client-s3": "^3.996.0",
+    "@fontsource/cal-sans": "^5.2.3",
     "@hookform/resolvers": "^3.10.0",
     "@napi-rs/canvas": "^0.1.95",
     "@radix-ui/react-accordion": "1.2.2",

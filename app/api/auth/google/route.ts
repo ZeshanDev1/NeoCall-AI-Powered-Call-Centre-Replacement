@@ -174,17 +174,28 @@ export async function POST(request: NextRequest) {
 
     return response
   } catch (error) {
-    console.error('Google auth error:', error)
     const message = String((error as any)?.message || 'Google sign-in failed')
+    // Log full error in all environments so Vercel function logs show the real cause
+    console.error('[Google auth] error:', message, error)
+
     const isTokenError =
       message.includes('token') ||
       message.includes('audience') ||
       message.includes('issuer') ||
       message.includes('email is not verified')
 
+    const isMissingConfig =
+      message.includes('MONGODB_URI') ||
+      message.includes('JWT_SECRET') ||
+      message.includes('not configured')
+
     return NextResponse.json(
       {
-        error: isTokenError ? 'Google sign-in failed' : 'Google sign-in failed due to server error',
+        error: isTokenError
+          ? 'Google sign-in failed'
+          : isMissingConfig
+          ? 'Server configuration error — check environment variables'
+          : 'Google sign-in failed due to server error',
         details: process.env.NODE_ENV !== 'production' ? message : undefined,
       },
       { status: isTokenError ? 401 : 500 }

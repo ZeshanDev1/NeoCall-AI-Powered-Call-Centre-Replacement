@@ -79,8 +79,8 @@
 @theme inline {
   --font-sans: var(--font-geist-sans), "Geist", "Geist Fallback", system-ui, sans-serif;
   --font-mono: var(--font-geist-mono), "Geist Mono", "Geist Mono Fallback", monospace;
-  --font-display: "Cal Sans", var(--font-geist-sans), system-ui, sans-serif;
-  --font-heading: "Instrument Sans", var(--font-geist-sans), system-ui, sans-serif;
+  --font-display: var(--font-cal-sans), "Cal Sans", var(--font-geist-sans), system-ui, sans-serif;
+  --font-heading: var(--font-instrument-sans), "Instrument Sans", var(--font-geist-sans), system-ui, sans-serif;
   --font-syne: "Syne", "Geist", "Geist Fallback";
   --font-dm: "DM Sans", "Geist", "Geist Fallback";
   --color-background: var(--background);
@@ -158,11 +158,11 @@
 }
 
 .font-display {
-  font-family: "Cal Sans", var(--font-geist-sans), system-ui, sans-serif;
+  font-family: var(--font-cal-sans), "Cal Sans", var(--font-geist-sans), system-ui, sans-serif;
 }
 
 .font-heading {
-  font-family: "Instrument Sans", var(--font-geist-sans), system-ui, sans-serif;
+  font-family: var(--font-instrument-sans), "Instrument Sans", var(--font-geist-sans), system-ui, sans-serif;
 }
 
 @keyframes floatSlow {
@@ -212,6 +212,25 @@
 .surface-card {
   animation-delay: 220ms;
 }
+
+@keyframes speak-ring {
+  0%   { transform: scale(0.92); opacity: 0.55; }
+  60%  { transform: scale(1.18); opacity: 0; }
+  100% { transform: scale(1.18); opacity: 0; }
+}
+@keyframes speak-ring-outer {
+  0%   { transform: scale(0.92); opacity: 0.3; }
+  70%  { transform: scale(1.32); opacity: 0; }
+  100% { transform: scale(1.32); opacity: 0; }
+}
+@keyframes speak-ring-outermost {
+  0%   { transform: scale(0.92); opacity: 0.15; }
+  80%  { transform: scale(1.48); opacity: 0; }
+  100% { transform: scale(1.48); opacity: 0; }
+}
+.animate-speak-ring          { animation: speak-ring          2.4s ease-out infinite; }
+.animate-speak-ring-outer    { animation: speak-ring-outer    2.4s ease-out infinite 0.5s; }
+.animate-speak-ring-outermost{ animation: speak-ring-outermost 2.4s ease-out infinite 1s; }
 
 @keyframes testimonial-column-scroll {
   0% {
