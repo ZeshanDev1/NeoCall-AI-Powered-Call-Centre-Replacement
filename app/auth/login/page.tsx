@@ -10,14 +10,9 @@ import { Input } from "@/components/ui/input"
 import { Label } from "@/components/ui/label"
 import { AlertCircle, CheckCircle2 } from "lucide-react"
 import { useRouter } from "next/navigation"
-import Script from "next/script"
 import { AuthAlert, AuthShell } from "@/app/auth/components/auth-shell"
-
-declare global {
-  interface Window {
-    google?: any
-  }
-}
+import { GoogleSignInButton } from "@/components/auth/google-sign-in-button"
+import { useCallback } from "react"
 
 function LoginPageContent() {
   const router = useRouter()
@@ -25,37 +20,8 @@ function LoginPageContent() {
   const [email, setEmail] = useState("")
   const [password, setPassword] = useState("")
   const [loading, setLoading] = useState(false)
-  const [googleReady, setGoogleReady] = useState(false)
   const [error, setError] = useState("")
   const [successMessage, setSuccessMessage] = useState(searchParams.get("message") || "")
-  const googleClientId = process.env.NEXT_PUBLIC_GOOGLE_CLIENT_ID
-
-  useEffect(() => {
-    if (!googleClientId) {
-      return
-    }
-
-    if (typeof window !== "undefined" && window.google) {
-      setGoogleReady(true)
-      return
-    }
-
-    const intervalId = window.setInterval(() => {
-      if (window.google) {
-        setGoogleReady(true)
-        window.clearInterval(intervalId)
-      }
-    }, 250)
-
-    const timeoutId = window.setTimeout(() => {
-      window.clearInterval(intervalId)
-    }, 10000)
-
-    return () => {
-      window.clearInterval(intervalId)
-      window.clearTimeout(timeoutId)
-    }
-  }, [googleClientId])
 
   useEffect(() => {
     // Clear success message after 5 seconds
@@ -65,74 +31,41 @@ function LoginPageContent() {
     }
   }, [successMessage])
 
-  useEffect(() => {
-    if (!googleReady || !window.google) return
+  const handleGoogleCredential = useCallback(
+    async (credential: string) => {
+      setLoading(true)
+      setError("")
 
-    const clientId = googleClientId
-    if (!clientId) {
-      return
-    }
+      try {
+        const response = await fetch("/api/auth/google", {
+          method: "POST",
+          headers: {
+            "Content-Type": "application/json",
+          },
+          body: JSON.stringify({ credential, remember: false }),
+        })
 
-    window.google.accounts.id.initialize({
-      client_id: clientId,
-      callback: async (credentialResponse: { credential?: string }) => {
-        const credential = credentialResponse?.credential
-        if (!credential) {
-          setError("Google sign-in failed")
+        const data = await response.json()
+        if (!response.ok) {
+          setError(data.error || "Google sign-in failed")
+          setLoading(false)
           return
         }
 
-        setLoading(true)
-        setError("")
+        localStorage.removeItem("authToken")
 
-        try {
-          const response = await fetch("/api/auth/google", {
-            method: "POST",
-            headers: {
-              "Content-Type": "application/json",
-            },
-            body: JSON.stringify({ credential, remember: false }),
-          })
-
-          const data = await response.json()
-          if (!response.ok) {
-            setError(data.error || "Google sign-in failed")
-            setLoading(false)
-            return
-          }
-
-          localStorage.removeItem("authToken")
-
-          if (data.user.role === "admin") {
-            router.push("/admin/dashboard")
-          } else {
-            router.push("/customer/dashboard")
-          }
-        } catch {
-          setError("Google sign-in failed")
-          setLoading(false)
+        if (data.user.role === "admin") {
+          router.push("/admin/dashboard")
+        } else {
+          router.push("/customer/dashboard")
         }
-      },
-    })
-
-    const target = document.getElementById("google-signin-login")
-    if (target) {
-      const rafId = window.requestAnimationFrame(() => {
-        target.innerHTML = ""
-        const width = Math.max(240, Math.floor(target.getBoundingClientRect().width || 0))
-        window.google.accounts.id.renderButton(target, {
-          theme: "outline",
-          size: "large",
-          width,
-          shape: "rectangular",
-          logo_alignment: "left",
-          text: "continue_with",
-        })
-      })
-
-      return () => window.cancelAnimationFrame(rafId)
-    }
-  }, [googleReady, googleClientId, router])
+      } catch {
+        setError("Google sign-in failed")
+        setLoading(false)
+      }
+    },
+    [router]
+  )
 
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault()
@@ -172,13 +105,7 @@ function LoginPageContent() {
   }
 
   return (
-    <>
-      <Script
-        src="https://accounts.google.com/gsi/client"
-        strategy="afterInteractive"
-        onLoad={() => setGoogleReady(true)}
-      />
-      <AuthShell
+    <AuthShell
         badge="Welcome Back"
         title="Sign in to NeoCall"
         subtitle="Access your workspace with a cleaner interface designed for focus and speed."
@@ -253,13 +180,13 @@ function LoginPageContent() {
             </div>
           </div>
 
-          <div
-            id="google-signin-login"
+          <GoogleSignInButton
+            containerId="google-signin-login"
+            onCredential={handleGoogleCredential}
             className="flex h-11 w-full items-center justify-center overflow-hidden rounded-xl border border-zinc-200 bg-white text-zinc-900 [&>div]:bg-white [&>div]:text-zinc-900"
           />
         </form>
       </AuthShell>
-    </>
   )
 }
 
