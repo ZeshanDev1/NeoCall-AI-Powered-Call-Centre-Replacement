@@ -3,7 +3,6 @@ import type { Metadata, Viewport } from "next"
 import { Geist, Geist_Mono, Instrument_Sans } from "next/font/google"
 import localFont from "next/font/local"
 import { Analytics } from "@vercel/analytics/next"
-import { LenisProvider } from "@/components/providers/lenis-provider"
 import "./globals.css"
 
 const geistSans = Geist({
@@ -69,7 +68,7 @@ export default function RootLayout({
   return (
     <html lang="en" className={`${geistSans.variable} ${geistMono.variable} ${calSans.variable} ${instrumentSans.variable}`}>
       <body className="font-sans antialiased bg-white text-zinc-900">
-        <LenisProvider>{children}</LenisProvider>
+        {children}
         <Analytics />
       </body>
     </html>

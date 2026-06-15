@@ -6,12 +6,12 @@ import { Sparkles, ArrowRight } from "lucide-react"
 
 export function HeroSection() {
   return (
-    <section className="relative flex min-h-[calc(100svh-4rem)] flex-col items-center justify-center overflow-hidden px-4 pb-16 pt-36 sm:px-6 lg:min-h-[calc(100svh-5rem)] lg:pb-20 lg:pt-44">
+    <section className="relative flex min-h-[calc(100svh-4rem)] flex-col items-center justify-center overflow-hidden px-4 pb-16 pt-28 sm:px-6 lg:min-h-[calc(100svh-5rem)] lg:pb-16 lg:pt-32">
       {/* Background gradient overlay */}
       <div className="absolute inset-0 bg-gradient-to-b from-zinc-900/50 via-transparent to-transparent" />
 
       {/* Content */}
-      <div className="relative z-10 mx-auto grid w-full max-w-3xl grid-cols-1 items-center gap-10 lg:max-w-[90rem] lg:grid-cols-2 lg:gap-16 xl:gap-20">
+      <div className="relative z-10 mx-auto grid w-full max-w-3xl grid-cols-1 items-center gap-8 lg:max-w-7xl lg:grid-cols-2 lg:gap-12 xl:gap-14">
 
         {/* ── Left column – copy ── */}
         <div className="order-2 flex flex-col items-center text-center lg:order-1 lg:items-start lg:text-left lg:pl-6 xl:pl-10">
@@ -25,7 +25,7 @@ export function HeroSection() {
           </div>
 
           {/* Headline */}
-          <h1 className="font-display text-balance text-5xl leading-[1.0] tracking-tight text-zinc-100 sm:text-6xl md:text-7xl xl:text-8xl">
+          <h1 className="font-display text-balance text-4xl leading-[1.05] tracking-tight text-zinc-100 sm:text-5xl md:text-6xl lg:text-6xl xl:text-7xl">
             Automate your
             <span className="block bg-gradient-to-r from-zinc-200 via-zinc-100 to-zinc-400 bg-clip-text text-transparent">
               phone calls with AI.
@@ -33,7 +33,7 @@ export function HeroSection() {
           </h1>
 
           {/* Subheadline */}
-          <p className="mt-6 max-w-lg text-pretty text-lg leading-relaxed text-zinc-400 sm:mt-7 sm:text-xl">
+          <p className="mt-5 max-w-lg text-pretty text-base leading-relaxed text-zinc-400 sm:mt-6 sm:text-lg">
             NeoCall answers, qualifies, and resolves customer calls 24/7 — so your team can focus on what matters most.
           </p>
 
@@ -108,7 +108,7 @@ export function HeroSection() {
         </div>
 
         {/* ── Right column – Robot Visual ── */}
-        <div className="order-1 flex justify-center lg:order-2 lg:justify-end lg:-mt-16 xl:-mt-24">
+        <div className="order-1 flex justify-center lg:order-2 lg:justify-end lg:-mt-6 xl:-mt-10">
           {/* Speaking-wave rings + glow container */}
           <div className="relative flex items-center justify-center">
 
@@ -123,7 +123,7 @@ export function HeroSection() {
             <img
               src="/robot-call.svg"
               alt="Animated AI Robot Assistant"
-              className="hero-robot relative h-56 w-56 max-w-full object-contain drop-shadow-2xl sm:h-72 sm:w-72 md:h-80 md:w-80 lg:h-[32rem] lg:w-[32rem] xl:h-[38rem] xl:w-[38rem]"
+              className="hero-robot relative h-48 w-48 max-w-full object-contain drop-shadow-2xl sm:h-56 sm:w-56 md:h-64 md:w-64 lg:h-72 lg:w-72 xl:h-80 xl:w-80"
             />
           </div>
         </div>
