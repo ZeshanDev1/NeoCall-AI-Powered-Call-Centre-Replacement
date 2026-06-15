@@ -25,7 +25,7 @@ export function HeroSection() {
           </div>
 
           {/* Headline */}
-          <h1 className="font-display text-balance text-4xl leading-[1.05] tracking-tight text-zinc-100 sm:text-5xl md:text-6xl lg:text-6xl xl:text-7xl">
+          <h1 className="font-display hero-title text-balance tracking-tight text-zinc-100">
             Automate your
             <span className="block bg-gradient-to-r from-zinc-200 via-zinc-100 to-zinc-400 bg-clip-text text-transparent">
               phone calls with AI.
@@ -123,7 +123,7 @@ export function HeroSection() {
             <img
               src="/robot-call.svg"
               alt="Animated AI Robot Assistant"
-              className="hero-robot relative h-48 w-48 max-w-full object-contain drop-shadow-2xl sm:h-56 sm:w-56 md:h-64 md:w-64 lg:h-72 lg:w-72 xl:h-80 xl:w-80"
+              className="hero-robot hero-robot-size relative object-contain drop-shadow-2xl"
             />
           </div>
         </div>

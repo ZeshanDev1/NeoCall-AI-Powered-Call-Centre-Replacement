@@ -1,6 +1,10 @@
 @import "tailwindcss";
 @import "tw-animate-css";
 
+@source "../app/**/*.{js,ts,jsx,tsx,mdx}";
+@source "../components/**/*.{js,ts,jsx,tsx,mdx}";
+@source "../lib/**/*.{js,ts,jsx,tsx,mdx}";
+
 @custom-variant dark (&:is(.dark *));
 
 :root {
@@ -150,6 +154,7 @@
 
 @layer base {
   html {
+    font-size: 16px;
     -webkit-text-size-adjust: 100%;
     text-size-adjust: 100%;
   }
@@ -169,6 +174,28 @@
 
 .font-heading {
   font-family: var(--font-instrument-sans), "Instrument Sans", var(--font-geist-sans), system-ui, sans-serif;
+}
+
+/* Fluid typography — same computed size on localhost and Vercel regardless of breakpoint gaps */
+.hero-title {
+  font-size: clamp(2.25rem, 4vw + 0.5rem, 4.5rem);
+  line-height: 1.05;
+}
+
+.section-title {
+  font-size: clamp(1.875rem, 2.5vw + 0.75rem, 3rem);
+  line-height: 1.1;
+}
+
+.section-title-lg {
+  font-size: clamp(2rem, 3vw + 0.75rem, 3.75rem);
+  line-height: 1.1;
+}
+
+.hero-robot-size {
+  width: min(100%, clamp(12rem, 32vw, 20rem));
+  height: auto;
+  aspect-ratio: 1 / 1;
 }
 
 @keyframes floatSlow {

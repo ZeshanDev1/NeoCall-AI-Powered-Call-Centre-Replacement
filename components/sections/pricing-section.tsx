@@ -48,7 +48,7 @@ export function PricingSection() {
         {/* Section Header */}
         <div className="text-center mb-16">
           <p className="text-sm font-medium text-zinc-500 uppercase tracking-wider mb-4">Pricing</p>
-          <h2 className="font-display text-5xl md:text-6xl lg:text-7xl text-zinc-100 mb-4">
+          <h2 className="font-display section-title-lg text-zinc-100 mb-4">
             Simple, transparent pricing
           </h2>
           <p className="text-zinc-500 max-w-xl mx-auto text-balance text-lg md:text-xl lg:text-2xl">
@@ -80,7 +80,7 @@ export function PricingSection() {
               {/* Price */}
               <div className="mb-6">
                 <span
-                  className={`font-display text-5xl ${plan.highlighted ? "text-zinc-900" : "text-zinc-100"}`}
+                  className={`font-display section-title ${plan.highlighted ? "text-zinc-900" : "text-zinc-100"}`}
                 >
                   {plan.price}
                 </span>

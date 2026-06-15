@@ -22,6 +22,7 @@ const calSans = localFont({
   display: "swap",
   weight: "400",
   preload: true,
+  adjustFontFallback: false,
   fallback: ["system-ui", "sans-serif"],
 })
 
@@ -57,6 +58,7 @@ export const metadata: Metadata = {
 export const viewport: Viewport = {
   width: "device-width",
   initialScale: 1,
+  maximumScale: 5,
   viewportFit: "cover",
 }
 
