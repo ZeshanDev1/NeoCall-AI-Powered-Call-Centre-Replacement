@@ -1,4 +1,5 @@
 @import "tailwindcss";
+@import "@fontsource/cal-sans/latin-400.css";
 @import "tw-animate-css";
 
 @custom-variant dark (&:is(.dark *));
@@ -79,7 +80,7 @@
 @theme inline {
   --font-sans: var(--font-geist-sans), "Geist", "Geist Fallback", system-ui, sans-serif;
   --font-mono: var(--font-geist-mono), "Geist Mono", "Geist Mono Fallback", monospace;
-  --font-display: var(--font-cal-sans), "Cal Sans", var(--font-geist-sans), system-ui, sans-serif;
+  --font-display: "Cal Sans", var(--font-geist-sans), system-ui, sans-serif;
   --font-heading: var(--font-instrument-sans), "Instrument Sans", var(--font-geist-sans), system-ui, sans-serif;
   --font-syne: "Syne", "Geist", "Geist Fallback";
   --font-dm: "DM Sans", "Geist", "Geist Fallback";
@@ -158,7 +159,9 @@
 }
 
 .font-display {
-  font-family: var(--font-cal-sans), "Cal Sans", var(--font-geist-sans), system-ui, sans-serif;
+  font-family: "Cal Sans", var(--font-geist-sans), system-ui, sans-serif;
+  font-weight: 400;
+  font-synthesis: none;
 }
 
 .font-heading {

@@ -12,7 +12,7 @@ export function ImpactSection() {
         {/* Impact Section Header */}
         <div className="text-center mb-12">
           <p className="text-sm font-medium text-zinc-500 uppercase tracking-wider mb-4">By The Numbers</p>
-          <h2 className="font-display text-4xl font-bold text-zinc-100 mb-4 md:text-5xl lg:text-6xl">
+          <h2 className="font-display text-4xl text-zinc-100 mb-4 md:text-5xl lg:text-6xl">
             Proven performance
           </h2>
           <p className="text-zinc-500 max-w-lg mx-auto text-balance md:text-lg lg:text-xl">
@@ -30,7 +30,7 @@ export function ImpactSection() {
               {/* Subtle gradient on hover */}
               <div className="absolute inset-0 bg-gradient-to-t from-zinc-500/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
               <div className="relative">
-                <p className="font-display text-4xl md:text-5xl font-bold text-zinc-100 mb-1 group-hover:text-white transition-colors lg:text-6xl">
+                <p className="font-display text-4xl md:text-5xl text-zinc-100 mb-1 group-hover:text-white transition-colors lg:text-6xl">
                   {metric.value}
                 </p>
                 <p className="text-sm font-medium text-zinc-400 mb-1 md:text-base">{metric.label}</p>

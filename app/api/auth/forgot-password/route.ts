@@ -3,9 +3,9 @@ import dbConnect from "@/lib/mongodb"
 import Auth from "@/lib/models/Auth"
 import { createPasswordResetTransporter, otpStore } from "@/lib/auth/password-reset-otp"
 
-const transporter = createPasswordResetTransporter()
-
 export async function POST(request: NextRequest) {
+  // Transporter created lazily at request-time so missing SMTP env vars don't crash the build
+  const transporter = createPasswordResetTransporter()
   try {
     await dbConnect()
 

@@ -13,7 +13,7 @@ export function Navbar() {
   return (
     <header className="fixed top-0 left-0 right-0 z-40 px-3 py-4 sm:px-4">
       <nav className="mx-auto flex h-14 w-full max-w-7xl items-center justify-between rounded-full border border-white/10 bg-black/40 px-5 backdrop-blur-xl shadow-[0_4px_30px_rgba(0,0,0,0.5)] ring-1 ring-white/5 sm:h-16 sm:px-8 lg:px-10 supports-[backdrop-filter]:bg-black/20">
-        <Link href="/" className="group flex items-center gap-2.5 font-display text-xl font-bold tracking-tight sm:text-2xl">
+        <Link href="/" className="group flex items-center gap-2.5 font-display text-xl tracking-tight sm:text-2xl">
           <div className="flex h-8 w-8 items-center justify-center rounded-full bg-white text-black shadow-lg shadow-white/20 transition-transform duration-300 group-hover:scale-110 group-hover:shadow-white/40">
             <PhoneCall className="h-4 w-4" />
           </div>

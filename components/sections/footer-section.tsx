@@ -28,7 +28,7 @@ export function FooterSection() {
         <div className="grid grid-cols-2 md:grid-cols-4 gap-8 mb-12">
           {/* Brand */}
           <div className="col-span-2 md:col-span-1">
-            <Link href="/" className="font-display text-xl font-semibold text-zinc-100">
+            <Link href="/" className="font-display text-xl text-zinc-100">
               NeoCall
             </Link>
             <p className="mt-4 text-sm text-zinc-500 max-w-xs">

@@ -28,7 +28,7 @@ export function FeaturesSection() {
           className="text-center mb-12"
         >
           <p className="text-sm font-medium text-zinc-500 uppercase tracking-wider mb-4">Features</p>
-          <h2 className="font-display text-4xl md:text-5xl lg:text-6xl font-bold text-zinc-100 mb-4">
+          <h2 className="font-display text-4xl md:text-5xl lg:text-6xl text-zinc-100 mb-4">
             Powerful AI call handling
           </h2>
           <p className="text-zinc-500 max-w-xl mx-auto text-balance md:text-lg lg:text-xl">
@@ -170,7 +170,7 @@ export function FeaturesSection() {
                 <div className="mt-auto">
                   <div className="flex items-baseline gap-2 mb-3">
                     <motion.span
-                      className="text-5xl font-display font-bold text-zinc-100 md:text-6xl"
+                      className="text-5xl font-display text-zinc-100 md:text-6xl"
                       initial={{ opacity: 0 }}
                       whileInView={{ opacity: 1 }}
                       viewport={{ once: true }}

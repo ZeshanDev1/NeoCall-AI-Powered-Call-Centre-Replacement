@@ -25,7 +25,7 @@ export function HeroSection() {
           </div>
 
           {/* Headline */}
-          <h1 className="font-display text-balance text-5xl font-black leading-[1.0] tracking-tight text-zinc-100 sm:text-6xl md:text-7xl xl:text-8xl">
+          <h1 className="font-display text-balance text-5xl leading-[1.0] tracking-tight text-zinc-100 sm:text-6xl md:text-7xl xl:text-8xl">
             Automate your
             <span className="block bg-gradient-to-r from-zinc-200 via-zinc-100 to-zinc-400 bg-clip-text text-transparent">
               phone calls with AI.

@@ -1,7 +1,6 @@
 import type React from "react"
 import type { Metadata, Viewport } from "next"
 import { Geist, Geist_Mono, Instrument_Sans } from "next/font/google"
-import localFont from "next/font/local"
 import { Analytics } from "@vercel/analytics/next"
 import { LenisProvider } from "@/components/providers/lenis-provider"
 import "./globals.css"
@@ -16,13 +15,7 @@ const geistMono = Geist_Mono({
   variable: "--font-geist-mono",
 })
 
-// Cal Sans self-hosted — guaranteed to load on Vercel
-const calSans = localFont({
-  src: "../public/fonts/CalSans-Regular.woff2",
-  variable: "--font-cal-sans",
-  display: "swap",
-  weight: "400",
-})
+// Cal Sans is loaded via @fontsource/cal-sans in globals.css (bundled at build time)
 
 const instrumentSans = Instrument_Sans({
   subsets: ["latin"],
@@ -65,8 +58,8 @@ export default function RootLayout({
   children: React.ReactNode
 }>) {
   return (
-    <html lang="en">
-      <body className={`${geistSans.variable} ${geistMono.variable} ${calSans.variable} ${instrumentSans.variable} font-sans antialiased bg-white text-zinc-900`}>
+    <html lang="en" className={`${geistSans.variable} ${geistMono.variable} ${instrumentSans.variable}`}>
+      <body className="font-sans antialiased bg-white text-zinc-900">
         <LenisProvider>{children}</LenisProvider>
         <Analytics />
       </body>

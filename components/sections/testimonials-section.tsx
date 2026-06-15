@@ -79,7 +79,7 @@ export function TestimonialsSection() {
         >
           <div className="border border-zinc-800 py-1.5 px-4 rounded-full text-sm text-zinc-400">Testimonials</div>
 
-          <h2 className="font-display mt-6 text-center text-5xl font-bold tracking-tight text-zinc-100 md:text-6xl lg:text-7xl">
+          <h2 className="font-display mt-6 text-center text-5xl tracking-tight text-zinc-100 md:text-6xl lg:text-7xl">
             Loved by businesses everywhere
           </h2>
           <p className="text-center mt-4 text-zinc-500 text-lg text-balance md:text-xl lg:text-2xl">
